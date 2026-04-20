@@ -24,6 +24,8 @@ def init_db():
     conn.commit()
     conn.close()
 
+init_db()
+
 @app.route('/api/books', methods=['GET'])
 def get_books():
     conn = get_db()
